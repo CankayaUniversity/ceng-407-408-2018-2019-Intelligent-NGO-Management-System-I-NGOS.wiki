@@ -1,3 +1,5 @@
 Welcome to the CENG-407-408-Intelligent-NGO-Management-System-I-NGOS wiki!
 
 Non-Governmental Organizations (NGOs) are non-profit and volunteer-based groups organized at different levels such as local, national or international serving in era of social development, human rights, education, health and environment. NGO management differs from business management and public sector management, and is complex in the design and implementation of such systems. This project aims to facilitate the management process of education-based NGOs through the Intelligent NGOs Management System (I-NGOS), to relax the management system and to ensure that all processes are carried out through this software. The most important criterion that differentiates this project from its counterparts is that it aims to ensure that all processes of the organization are carried out in a digital environment with a single program.
+
+![Ozge Kokturk & Gizem Ulug](https://github.com/CankayaUniversity/ceng-407-408-Intelligent-NGO-Management-System-I-NGOS/blob/master/OzgeKokturkGizemUlug.jpg)
